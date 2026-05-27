@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noir Brew — Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVIGATION ░░ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <svg class="nav__logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="19" stroke="#c9a96e" stroke-width="1.5"/>
+          <path d="M12 26c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M20 18v-4M16 15l1.5 2M24 15l-1.5 2" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M28 20h2a2 2 0 0 1 0 4h-2" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Noir Brew</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#menu" class="btn btn--outline btn--sm">Order Now</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__beans">
+        <div class="bean bean--1"></div>
+        <div class="bean bean--2"></div>
+        <div class="bean bean--3"></div>
+        <div class="bean bean--4"></div>
+        <div class="bean bean--5"></div>
+      </div>
+      <div class="hero__steam">
+        <div class="steam steam--1"></div>
+        <div class="steam steam--2"></div>
+        <div class="steam steam--3"></div>
+      </div>
+    </div>
+    <div class="hero__content reveal">
+      <p class="hero__eyebrow">Est. 2019 · Specialty Coffee</p>
+      <h1 class="hero__title">
+        Where Every<br />
+        <em>Sip Tells</em><br />
+        a Story
+      </h1>
+      <p class="hero__sub">
+        Hand-roasted single-origin beans, brewed to perfection.<br />
+        Come find your ritual.
+      </p>
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--primary">Explore Menu</a>
+        <a href="#about" class="btn btn--ghost">Our Story ↓</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE STRIP ░░ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Espresso</span><span aria-hidden="true">✦</span>
+      <span>Cold Brew</span><span aria-hidden="true">✦</span>
+      <span>Cortado</span><span aria-hidden="true">✦</span>
+      <span>Pour Over</span><span aria-hidden="true">✦</span>
+      <span>Flat White</span><span aria-hidden="true">✦</span>
+      <span>Macchiato</span><span aria-hidden="true">✦</span>
+      <span>Espresso</span><span aria-hidden="true">✦</span>
+      <span>Cold Brew</span><span aria-hidden="true">✦</span>
+      <span>Cortado</span><span aria-hidden="true">✦</span>
+      <span>Pour Over</span><span aria-hidden="true">✦</span>
+      <span>Flat White</span><span aria-hidden="true">✦</span>
+      <span>Macchiato</span><span aria-hidden="true">✦</span>
+    </div>
+  </div>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__cup">
+            <svg viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Cup body -->
+              <path d="M40 80 L55 230 Q55 240 70 240 L150 240 Q165 240 165 230 L180 80 Z" fill="#1a1008" stroke="#c9a96e" stroke-width="1.5"/>
+              <!-- Cup rim -->
+              <rect x="35" y="70" width="150" height="16" rx="8" fill="#241810" stroke="#c9a96e" stroke-width="1.5"/>
+              <!-- Handle -->
+              <path d="M165 130 Q200 130 200 165 Q200 200 165 200" stroke="#c9a96e" stroke-width="8" stroke-linecap="round" fill="none"/>
+              <!-- Coffee surface -->
+              <ellipse cx="110" cy="78" rx="60" ry="8" fill="#3d1f0a"/>
+              <!-- Latte art -->
+              <path class="latte-art" d="M90 78 Q110 65 130 78 Q110 91 90 78Z" stroke="#c9a96e" stroke-width="1" fill="none" opacity="0.6"/>
+              <circle class="latte-art" cx="110" cy="78" r="4" fill="#c9a96e" opacity="0.4"/>
+              <!-- Saucer -->
+              <ellipse cx="110" cy="245" rx="80" ry="10" fill="#1a1008" stroke="#c9a96e" stroke-width="1"/>
+              <!-- Steam -->
+              <path class="cup-steam cup-steam--1" d="M85 68 Q80 55 85 42 Q90 29 85 16" stroke="#c9a96e" stroke-width="2" stroke-linecap="round" fill="none" opacity="0"/>
+              <path class="cup-steam cup-steam--2" d="M110 65 Q105 52 110 39 Q115 26 110 13" stroke="#c9a96e" stroke-width="2" stroke-linecap="round" fill="none" opacity="0"/>
+              <path class="cup-steam cup-steam--3" d="M135 68 Q130 55 135 42 Q140 29 135 16" stroke="#c9a96e" stroke-width="2" stroke-linecap="round" fill="none" opacity="0"/>
+            </svg>
+          </div>
+          <div class="about__badge">
+            <span class="about__badge-num">7+</span>
+            <span class="about__badge-txt">Years<br/>Crafting</span>
+          </div>
+        </div>
+        <div class="about__text reveal">
+          <p class="section__eyebrow">Our Story</p>
+          <h2 class="section__title">Dark Roasted<br /><em>Passion</em></h2>
+          <p class="about__body">
+            Born in a small warehouse, Noir Brew was founded on one obsession:
+            the perfect cup. We source our beans directly from farmers across
+            Ethiopia, Colombia, and Guatemala — paying above fair-trade prices
+            because exceptional coffee starts with exceptional relationships.
+          </p>
+          <p class="about__body">
+            Every batch is roasted in-house, every espresso pulled with intent.
+            We don't do ordinary.
+          </p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">12</span>
+              <span class="stat__label">Origins</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">50k+</span>
+              <span class="stat__label">Cups Served</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">3</span>
+              <span class="stat__label">Locations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ MENU ░░ -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">What We Brew</p>
+        <h2 class="section__title">Our <em>Menu</em></h2>
+        <p class="section__desc">Every drink, carefully dialed in.</p>
+      </div>
+
+      <div class="menu__tabs" role="tablist">
+        <button class="menu__tab menu__tab--active" data-tab="hot" role="tab">Hot Drinks</button>
+        <button class="menu__tab" data-tab="cold" role="tab">Cold Drinks</button>
+        <button class="menu__tab" data-tab="food" role="tab">Bites</button>
+      </div>
+
+      <!-- Hot Drinks -->
+      <div class="menu__panel menu__panel--active" id="tab-hot">
+        <div class="menu__grid">
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:25">
+              <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#2a1505"/><circle cx="40" cy="40" r="16" fill="#3d1f0a"/><circle cx="40" cy="40" r="6" fill="#c9a96e" opacity=".4"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Espresso</h3>
+                <span class="menu-card__price">$3.50</span>
+              </div>
+              <p>Double shot, 18g in / 36g out. Chocolate and walnut finish.</p>
+              <div class="menu-card__tags"><span>Intense</span><span>Bold</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:30">
+              <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="28" fill="#1c0d05"/><ellipse cx="40" cy="42" rx="18" ry="14" fill="#3d1f0a"/><path d="M28 38 Q40 30 52 38" stroke="#c9a96e" stroke-width="1.5" fill="none" opacity=".5"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Flat White</h3>
+                <span class="menu-card__price">$4.80</span>
+              </div>
+              <p>Ristretto base with velvety micro-foam. Silky and smooth.</p>
+              <div class="menu-card__tags"><span>Smooth</span><span>Creamy</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:20">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="20" y="24" width="40" height="34" rx="4" fill="#2a1505"/><rect x="22" y="26" width="36" height="6" rx="2" fill="#3d1f0a"/><path d="M55 34 Q64 34 64 42 Q64 50 55 50" stroke="#c9a96e" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Cortado</h3>
+                <span class="menu-card__price">$4.20</span>
+              </div>
+              <p>Equal parts espresso and warm milk. Balance in every sip.</p>
+              <div class="menu-card__tags"><span>Balanced</span><span>Warm</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:35">
+              <svg viewBox="0 0 80 80" fill="none"><path d="M22 58 L28 28 Q29 24 33 24 L47 24 Q51 24 52 28 L58 58 Z" fill="#2a1505" stroke="#c9a96e" stroke-width="1"/><rect x="18" y="56" width="44" height="4" rx="2" fill="#1a0d05"/><ellipse cx="40" cy="26" rx="9" ry="3" fill="#3d1f0a"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Pour Over</h3>
+                <span class="menu-card__price">$5.50</span>
+              </div>
+              <p>Single-origin Ethiopia Yirgacheffe. Bright, floral, fruity.</p>
+              <div class="menu-card__tags"><span>Floral</span><span>Light</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:28">
+              <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="44" r="22" fill="#2a1505"/><circle cx="40" cy="44" r="14" fill="#1c0d05"/><path d="M33 38 Q40 32 47 38 Q40 44 33 38Z" fill="#c9a96e" opacity=".3"/><path d="M40 38 Q40 32 40 44" stroke="#c9a96e" stroke-width="1" opacity=".5"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Cappuccino</h3>
+                <span class="menu-card__price">$4.50</span>
+              </div>
+              <p>Classic thirds: espresso, steamed milk, thick foam. A timeless ritual.</p>
+              <div class="menu-card__tags"><span>Classic</span><span>Frothy</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:22">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="24" y="22" width="32" height="38" rx="16" fill="#2a1505" stroke="#c9a96e" stroke-width="1"/><rect x="28" y="26" width="24" height="8" rx="4" fill="#3d1f0a"/><circle cx="40" cy="50" r="6" fill="#c9a96e" opacity=".2"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Macchiato</h3>
+                <span class="menu-card__price">$4.00</span>
+              </div>
+              <p>Espresso marked with a dollop of foam. Short and punchy.</p>
+              <div class="menu-card__tags"><span>Intense</span><span>Short</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cold Drinks -->
+      <div class="menu__panel" id="tab-cold">
+        <div class="menu__grid">
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:200">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="28" y="20" width="24" height="44" rx="4" fill="#0a1a2a"/><rect x="30" y="22" width="20" height="8" rx="2" fill="#0d2235"/><line x1="40" y1="16" x2="40" y2="22" stroke="#c9a96e" stroke-width="2" stroke-linecap="round"/><circle cx="40" cy="50" r="8" fill="#0d2235"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Cold Brew</h3>
+                <span class="menu-card__price">$5.00</span>
+              </div>
+              <p>24-hour steep. Smooth, low-acid, intensely dark concentrate.</p>
+              <div class="menu-card__tags"><span>Smooth</span><span>Cold</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:190">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="26" y="22" width="28" height="42" rx="4" fill="#0a1a2a"/><rect x="28" y="24" width="10" height="36" rx="2" fill="#1a3040" opacity=".6"/><rect x="42" y="24" width="10" height="36" rx="2" fill="#0d2235" opacity=".4"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Iced Latte</h3>
+                <span class="menu-card__price">$5.50</span>
+              </div>
+              <p>Espresso over ice with cold oat milk. Your daily refresh.</p>
+              <div class="menu-card__tags"><span>Refreshing</span><span>Milky</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:180">
+              <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="44" r="22" fill="#0a1a2a"/><path d="M28 36 Q40 28 52 36 Q52 52 40 56 Q28 52 28 36Z" fill="#0d2235"/><circle cx="40" cy="42" r="4" fill="#c9a96e" opacity=".3"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Nitro Cold Brew</h3>
+                <span class="menu-card__price">$6.00</span>
+              </div>
+              <p>Nitrogen-infused cold brew. Creamy cascade, velvety texture.</p>
+              <div class="menu-card__tags"><span>Velvety</span><span>Premium</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:210">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="24" y="18" width="32" height="48" rx="16" fill="#0a1a2a" stroke="#c9a96e" stroke-width="1"/><rect x="28" y="22" width="24" height="10" rx="5" fill="#0d2235"/><ellipse cx="40" cy="56" rx="10" ry="5" fill="#c9a96e" opacity=".15"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Iced Matcha</h3>
+                <span class="menu-card__price">$5.80</span>
+              </div>
+              <p>Ceremonial grade matcha shaken with oat milk over ice.</p>
+              <div class="menu-card__tags"><span>Earthy</span><span>Green</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Food -->
+      <div class="menu__panel" id="tab-food">
+        <div class="menu__grid">
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:40">
+              <svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="46" rx="26" ry="16" fill="#3d1f0a"/><ellipse cx="40" cy="42" rx="22" ry="12" fill="#2a1505"/><path d="M30 42 Q40 36 50 42" stroke="#c9a96e" stroke-width="1.5" fill="none" opacity=".5"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Butter Croissant</h3>
+                <span class="menu-card__price">$4.00</span>
+              </div>
+              <p>Freshly baked, flaky layers, deeply buttered. Classic French.</p>
+              <div class="menu-card__tags"><span>Flaky</span><span>Buttery</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:45">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="22" y="32" width="36" height="26" rx="3" fill="#2a1505" stroke="#c9a96e" stroke-width="1"/><rect x="22" y="32" width="36" height="8" rx="3" fill="#3d1f0a"/><circle cx="32" cy="50" r="4" fill="#1a0d05"/><circle cx="48" cy="50" r="4" fill="#1a0d05"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Chocolate Brownie</h3>
+                <span class="menu-card__price">$4.50</span>
+              </div>
+              <p>Dense, fudgy, 72% dark chocolate. Pairs perfectly with espresso.</p>
+              <div class="menu-card__tags"><span>Sweet</span><span>Rich</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:50">
+              <svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="50" rx="24" ry="10" fill="#2a1505"/><ellipse cx="40" cy="44" rx="20" ry="8" fill="#3d1f0a"/><rect x="36" y="26" width="8" height="18" rx="1" fill="#c9a96e" opacity=".3"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Avocado Toast</h3>
+                <span class="menu-card__price">$9.00</span>
+              </div>
+              <p>Sourdough, smashed avo, chili flakes, poached egg, microgreens.</p>
+              <div class="menu-card__tags"><span>Savory</span><span>Fresh</span></div>
+            </div>
+          </div>
+          <div class="menu-card reveal">
+            <div class="menu-card__img" style="--hue:55">
+              <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="44" r="22" fill="#1a0d05"/><circle cx="40" cy="44" r="16" fill="#2a1505"/><circle cx="40" cy="44" r="8" fill="#3d1f0a"/><circle cx="40" cy="44" r="3" fill="#c9a96e" opacity=".5"/></svg>
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__top">
+                <h3>Almond Cake</h3>
+                <span class="menu-card__price">$5.50</span>
+              </div>
+              <p>Gluten-free almond flour cake, orange zest, honey drizzle.</p>
+              <div class="menu-card__tags"><span>Nutty</span><span>GF</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EXPERIENCE ░░ -->
+  <section class="experience section">
+    <div class="container">
+      <div class="experience__grid">
+        <div class="exp-card reveal" style="--delay:.0s">
+          <div class="exp-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8 L28 18 L39 18 L30 25 L33 36 L24 29 L15 36 L18 25 L9 18 L20 18 Z" stroke="#c9a96e" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Single Origin</h3>
+          <p>Direct trade beans, each with a unique flavour story from farm to cup.</p>
+        </div>
+        <div class="exp-card reveal" style="--delay:.1s">
+          <div class="exp-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14" stroke="#c9a96e" stroke-width="1.5"/><path d="M24 16 L24 24 L30 28" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Fresh Roasted</h3>
+          <p>Beans roasted every 48 hours in our open-air roastery downstairs.</p>
+        </div>
+        <div class="exp-card reveal" style="--delay:.2s">
+          <div class="exp-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 36 Q12 20 24 16 Q36 20 36 36" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/><path d="M18 36 Q18 24 24 22 Q30 24 30 36" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Expert Baristas</h3>
+          <p>Our team trains for 6 months before they touch your cup. Precision matters.</p>
+        </div>
+        <div class="exp-card reveal" style="--delay:.3s">
+          <div class="exp-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="20" width="28" height="20" rx="3" stroke="#c9a96e" stroke-width="1.5"/><path d="M16 20 V14 Q16 8 24 8 Q32 8 32 14 V20" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="30" r="3" fill="#c9a96e" opacity=".5"/></svg>
+          </div>
+          <h3>Cozy Ambience</h3>
+          <p>Designed for deep work or good conversations. Quiet corner or communal table — your call.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <p class="section__eyebrow">Find Us</p>
+          <h2 class="section__title">Come Say<br /><em>Hello</em></h2>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="#c9a96e" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" stroke="#c9a96e" stroke-width="1.5"/></svg>
+              <div>
+                <strong>Address</strong>
+                <span>128 Dark Roast Ave, Brooklyn, NY</span>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#c9a96e" stroke-width="1.5"/><path d="M12 7 v5 l3 3" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon–Fri 7am–7pm · Sat–Sun 8am–6pm</span>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z" stroke="#c9a96e" stroke-width="1.5"/></svg>
+              <div>
+                <strong>Phone</strong>
+                <span>+1 (718) 555-0192</span>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#c9a96e" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="#c9a96e" stroke-width="1.5"/></svg>
+              <div>
+                <strong>Email</strong>
+                <span>hello@noirbrew.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__form-wrap reveal">
+          <form class="contact__form" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <span class="form__error" id="nameError"></span>
+              </div>
+              <div class="form__group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <span class="form__error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">— Choose a topic —</option>
+                <option value="reservation">Reservation</option>
+                <option value="wholesale">Wholesale / Beans</option>
+                <option value="catering">Event Catering</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us anything..." rows="5" required></textarea>
+              <span class="form__error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span class="btn__text">Send Message</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="form__success" id="formSuccess">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#c9a96e" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Message sent! We'll be in touch soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="nav__logo">
+            <svg class="nav__logo-icon" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#c9a96e" stroke-width="1.5"/><path d="M12 26c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/><path d="M20 18v-4M16 15l1.5 2M24 15l-1.5 2" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/><path d="M28 20h2a2 2 0 0 1 0 4h-2" stroke="#c9a96e" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>Noir Brew</span>
+          </span>
+          <p>Specialty coffee, roasted with intention.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <div>
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="#menu">Hot Drinks</a></li>
+              <li><a href="#menu">Cold Drinks</a></li>
+              <li><a href="#menu">Food</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Wholesale</h4>
+            <ul>
+              <li><a href="#">Buy Beans</a></li>
+              <li><a href="#">Subscriptions</a></li>
+              <li><a href="#">Roastery Tours</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Noir Brew. All rights reserved.</span>
+        <span>Made with ♥ and too much espresso.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
